@@ -1,2 +1,81 @@
 # Student-Performance-Analysis
 A Python-based Student Performance Management System to calculate total marks, average, percentage, results, and subject-wise grades using lists, dictionaries, functions, loops, and conditional statements.
+
+# Student Performance Management System
+
+## About the Project
+The Student Performance Management System is a basic Python project designed to manage and analyze student academic performance.
+
+It stores student details and marks in a list of dictionaries and calculates total marks, average marks, percentage, results, and subject-wise grades.
+
+## Features
+- Store student details (Roll Number, Name, Branch).
+- Calculate total marks.
+- Calculate average marks.
+- Calculate percentage.
+- Check subject-wise Pass/Fail status.
+- Calculate overall student result.
+- Generate subject-wise grades.
+- Display complete student performance records.
+
+## Technologies Used
+- Python 3
+- Lists
+- Dictionaries
+- Functions
+- For Loops
+- If-Else Statements
+
+## Subjects
+- Python
+- SQL
+- Excel
+- Power BI
+
+## Grading System
+
+| Marks | Grade |
+|---|---|
+| Above 90 | A++ |
+| 81–90 | A |
+| 71–80 | B+ |
+| 61–70 | B |
+| 51–60 | C+ |
+| 45–50 | C |
+| 35–44 | D |
+| Below 35 | Fail |
+
+## Project Structure
+
+```text
+Student-Performance-Management/
+│
+├── main.py
+└── README.md
+```
+
+## Learning Outcomes
+Through this project, I practiced:
+- Python data structures.
+- Creating and calling functions.
+- Using loops and conditional statements.
+- Performing mathematical calculations.
+- Managing and displaying student records.
+
+## Future Improvements
+- Add new student records.
+- Search student records.
+- Update and delete student records.
+- Generate student rankings.
+- Implement file handling.
+
+## Author
+**Anshul Vishwakarma**
+
+Computer Science - Data Science
+
+GitHub: Add your GitHub Profile Link
+
+---
+
+*This project was developed as part of my Python programming practice to strengthen my fundamental programming concepts.*
