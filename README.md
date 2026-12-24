@@ -19,7 +19,8 @@ It stores student details and marks in a list of dictionaries and calculates tot
 - Display complete student performance records.
 
 ## Technologies Used
-- Python 3
+
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18"/> Python 3
 - Lists
 - Dictionaries
 - Functions
@@ -27,6 +28,7 @@ It stores student details and marks in a list of dictionaries and calculates tot
 - If-Else Statements
 
 ## Subjects
+
 - Python
 - SQL
 - Excel
@@ -48,10 +50,14 @@ It stores student details and marks in a list of dictionaries and calculates tot
 ## Project Structure
 
 ```text
-Student-Performance-Management/
+Student-Performance-Analysis/
 │
 ├── main.py
-└── README.md
+├── README.md
+├── output1.png
+├── output2.png
+├── output3.png
+└── output4.png
 ```
 
 ## Learning Outcomes
