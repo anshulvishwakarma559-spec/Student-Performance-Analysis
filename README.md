@@ -1,7 +1,7 @@
 # Student-Performance-Analysis
 A Python-based Student Performance Management System to calculate total marks, average, percentage, results, and subject-wise grades using lists, dictionaries, functions, loops, and conditional statements.
 
-# Student Performance Management System
+# Student Performance Management System # <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="32"/> Student Performance Analysis
 
 ## About the Project
 The Student Performance Management System is a basic Python project designed to manage and analyze student academic performance.
@@ -76,12 +76,11 @@ Through this project, I practiced:
 - Implement file handling.
 
 ## Author
+
 **Anshul Vishwakarma**
 
 Computer Science - Data Science
 
-GitHub: Add your GitHub Profile Link
-
----
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/anshulvishwakarma559-spec)
 
 *This project was developed as part of my Python programming practice to strengthen my fundamental programming concepts.*
